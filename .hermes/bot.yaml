@@ -1,0 +1,20 @@
+name: meridian
+title: Meridian
+description: "Institutional modeling desk — DCF, LBO, comps, merger math, IC memos. Illustrative close. Not advice."
+avatar:
+  silhouette: round
+  color: stone
+soul: SOUL.md
+skills:
+  - meridian
+toolsets:
+  - terminal
+  - web
+groups:
+  - markets
+mentions:
+  - quiet-alpha
+  - quiet-draw
+  - night-desk
+agent:
+  bot_mode_protocol: true
