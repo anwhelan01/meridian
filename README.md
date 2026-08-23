@@ -1,5 +1,21 @@
 # Meridian
 
+<div align="center">
+
+<p align="center">
+  <img src="public/og.jpg" alt="Meridian" width="100%" />
+</p>
+
+<p>
+  <a href="https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode"><img src="https://img.shields.io/badge/Hermes-Bot_Mode-6d28d9?style=for-the-badge&labelColor=0a0a0a" alt="Hermes Bot Mode" /></a>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&labelColor=0a0a0a&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/license-MIT-fbbf24?style=for-the-badge&labelColor=0a0a0a" alt="MIT" />
+  <img src="https://img.shields.io/badge/public-111111?style=for-the-badge&labelColor=0a0a0a" alt="public" />
+</p>
+
+</div>
+
+
 Institutional modeling desk. Eight names, live formulas, one blotter.
 
 DCF, LBO, comps, three-statement, merger math, CIMs, buyer lists, earnings notes, IC memos, KYC, GL recon, NAV tie-outs. Tweak an assumption and the grid, the football field, and the memo all move.
@@ -76,3 +92,29 @@ Do not send a Meridian number to a client. Do not file the IC memo. Replace the 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+## Hermes Bot Mode
+
+This desk is a named [Hermes](https://hermes-agent.nousresearch.com/) Bot — own model slot, memory, skills, routines, and `@mentions`.
+
+```bash
+# once
+curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+
+# this repo
+./scripts/install-hermes-bot.sh
+hermes -p meridian chat
+```
+
+In Hermes Desktop the Bot lands under **Bots**. Type `@meridian` from any chat; group it with the rest of the k3ss roster (`markets`).
+
+| File | Role |
+| --- | --- |
+| [`AGENTS.md`](AGENTS.md) | Project harness Hermes loads at session start |
+| [`.hermes/SOUL.md`](.hermes/SOUL.md) | Bot personality |
+| [`.hermes/bot.yaml`](.hermes/bot.yaml) | Roster, skills, groups |
+| [`.hermes/skills/meridian/SKILL.md`](.hermes/skills/meridian/SKILL.md) | Portable skill |
+
+Docs: [Bot Mode](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) · [Context files](https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files) · [Skills](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills)
